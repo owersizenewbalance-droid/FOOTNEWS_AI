@@ -1,72 +1,20 @@
-<!DOCTYPE html>
-<html lang="uz">
-<head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
-  <title>FOOT NEWS AI</title>
-  <link rel="stylesheet" href="./style.css" />
-</head>
-<body>
-  <!-- Splash ekran -->
-  <div id="splash-screen" class="splash">
-    <div class="splash-inner">
-      <div class="logo-ball">⚽</div>
-      <h1>FOOT <span>NEWS</span> AI</h1>
-      <p>Futbol yangiliklari. Sun'iy intellekt bilan.</p>
-      <div class="loader-bar"><div class="loader-fill"></div></div>
-    </div>
-  </div>
-
-  <div class="app-shell">
-    <!-- Yuqori sarlavha -->
-    <header class="top-header">
-      <div class="brand-row">
-        <button id="back-btn" class="icon-btn hidden" type="button" aria-label="Orqaga">←</button>
-        <div>
-          <h1 id="header-title">FOOT <span>NEWS</span> AI</h1>
-          <p id="header-sub" class="live-status">Avto-yangilanish faol</p>
-        </div>
-      </div>
-      <button id="top-search-btn" class="icon-btn" type="button" aria-label="Qidiruv">🔍</button>
-    </header>
-
-    <!-- Asosiy kontent -->
-    <main id="main-content" class="main-content"></main>
-
-    <!-- Maqola ko'rish oynasi -->
-    <section id="article-view" class="article-view hidden">
-      <div class="article-top-bar">
-        <button id="close-article-btn" class="pill-btn" type="button">← Orqaga</button>
-        <span id="article-badge" class="badge">Yangiliklar</span>
-      </div>
-      <div id="article-body"></div>
-    </section>
-
-    <!-- Pastki 5 ta asosiy menyu -->
-    <nav class="bottom-nav" aria-label="Asosiy menyu">
-      <button class="nav-item active" data-tab="home" type="button">
-        <span class="nav-ico">🏠</span>
-        <span>Asosiy</span>
-      </button>
-      <button class="nav-item" data-tab="live" type="button">
-        <span class="nav-ico">🛡️</span>
-        <span>Jonli</span>
-      </button>
-      <button class="nav-item" data-tab="search" type="button">
-        <span class="nav-ico">🔍</span>
-        <span>Qidiruv</span>
-      </button>
-      <button class="nav-item" data-tab="ai" type="button">
-        <span class="nav-ico">🧠</span>
+<button class="nav-btn" data-tab="ai" type="button">
+        <svg viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="2">
+          <rect x="6" y="7" width="12" height="11" rx="4" />
+          <path d="M12 3v4M9 12h.01M15 12h.01M9.5 15.5c1 .8 4 .8 5 0" stroke-linecap="round" />
+        </svg>
         <span>AI</span>
       </button>
-      <button class="nav-item" data-tab="menu" type="button">
-        <span class="nav-ico">☰</span>
+
+      <button class="nav-btn" data-tab="menu" type="button">
+        <svg viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="2.2">
+          <path d="M4 7h16M4 12h16M4 17h16" stroke-linecap="round" />
+        </svg>
         <span>Menyu</span>
       </button>
     </nav>
   </div>
 
-  <script src="./app.js"></script>
+  <script src="./app.js?v=3"></script>
 </body>
 </html>
