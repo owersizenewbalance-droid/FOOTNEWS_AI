@@ -19,7 +19,7 @@ document.addEventListener("DOMContentLoaded", () => {
       container.innerHTML = items
         .map((item) => {
           const title = item.title || "Yangilik";
-          const summary = item.summary || item.content  "";
+          const summary = item.summary || item.content ||  "";
           return (
             '<article class="news-card">' +
               "<h2>" + title + "</h2>" +
