@@ -1,10 +1,16 @@
 [
   {
     "title": "Chempionlar ligasi: turning asosiy o'yinlari",
-    "summary": "So'nggi uchrashuvlardagi muhim taktik qarorlar va xavfli vaziyatlar tahlili."
+    "summary": "So'nggi uchrashuvlardagi muhim taktik qarorlar va xavfli vaziyatlar tahlili.",
+    "category": "Chempionlar ligasi",
+    "date": "2026-11-28",
+    "image": ""
   },
   {
     "title": "Transfer yangiliklari va asosiy o'tishlar",
-    "summary": "Top-klublar atrofidagi eng dolzarb kelishuvlar va ehtimoliy kuchayishlar sharhi."
+    "summary": "Top-klublar atrofidagi eng dolzarb kelishuvlar va ehtimoliy kuchayishlar sharhi.",
+    "category": "Transferlar",
+    "date": "2026-11-27",
+    "image": ""
   }
 ]
