@@ -1,1 +1,45 @@
-style.css
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #111111;
+  color: #ffffff;
+}
+
+header {
+  padding: 20px;
+  background: #000000;
+  border-bottom: 1px solid #333333;
+}
+
+header h1 {
+  margin: 0 0 6px;
+}
+
+header p {
+  margin: 0;
+  color: #cccccc;
+}
+
+#news-container {
+  padding: 16px;
+  display: grid;
+  gap: 12px;
+}
+
+.news-card {
+  padding: 14px;
+  background: #1c1c1c;
+  border: 1px solid #333333;
+  border-radius: 8px;
+}
+
+.news-card h2 {
+  margin: 0 0 8px;
+  font-size: 18px;
+}
+
+.news-card p {
+  margin: 0;
+  color: #dddddd;
+  line-height: 1.4;
+}
