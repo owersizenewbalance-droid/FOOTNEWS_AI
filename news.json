@@ -1,1 +1,10 @@
-news.json
+[
+  {
+    "title": "Chempionlar ligasi: turning asosiy o'yinlari",
+    "summary": "So'nggi uchrashuvlardagi muhim taktik qarorlar va xavfli vaziyatlar tahlili."
+  },
+  {
+    "title": "Transfer yangiliklari va asosiy o'tishlar",
+    "summary": "Top-klublar atrofidagi eng dolzarb kelishuvlar va ehtimoliy kuchayishlar sharhi."
+  }
+]
