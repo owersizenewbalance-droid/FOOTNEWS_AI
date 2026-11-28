@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>FOOTNEWS AI</title>
-  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="./style.css" />
 </head>
 <body>
   <header>
@@ -12,10 +12,16 @@
     <p>Futbol yangiliklari va AI tahlil</p>
   </header>
 
+  <div id="filters">
+    <button type="button" data-category="all">Barchasi</button>
+    <button type="button" data-category="Chempionlar ligasi">Chempionlar ligasi</button>
+    <button type="button" data-category="Transferlar">Transferlar</button>
+  </div>
+
   <main id="news-container">
     <p>Yangiliklar yuklanmoqda...</p>
   </main>
 
-  <script src="app.js"></script>
+  <script src="./app.js"></script>
 </body>
 </html>
