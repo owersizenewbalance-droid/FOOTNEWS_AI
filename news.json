@@ -1,11 +1,11 @@
 {
   "news": [
     {
-      "id": 1,
+      "id": "1",
       "category": "Yangiliklar",
-      "title": "Eng so'nggi futbol yangiliklari shu yerda chiqadi",
-      "summary": "Bu yerga rost va dolzarb xabarning qisqa mazmunini kiriting.",
-      "body": "Maqolaning to'liq matni shu yerda joylashadi. Yangi xabar qo'shganingizda sayt va ilova uni avtomatik yuklaydi.",
+      "title": "Eng so'nggi futbol xabari shu yerda ko'rinadi",
+      "summary": "Qisqa mazmun",
+      "body": "To'liq maqola matnini news.json ichida yangilab borasiz. Sahifa har 30 soniyada o'zgarishni tekshirib yangilaydi.",
       "quote": "Futbol har doim yangi sahifalar ochadi.",
       "source": "FOOT NEWS AI",
       "time": "Hozir",
@@ -17,5 +17,6 @@
   "liveMatches": [],
   "transfers": [],
   "competitions": [],
-  "standings": []
+  "standings": [],
+  "stats": []
 }
