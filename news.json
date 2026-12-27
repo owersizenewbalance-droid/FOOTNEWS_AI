@@ -3,9 +3,9 @@
     {
       "id": "1",
       "category": "Yangiliklar",
-      "title": "Eng so'nggi futbol xabari shu yerda ko'rinadi",
-      "summary": "Qisqa mazmun",
-      "body": "To'liq maqola matnini news.json ichida yangilab borasiz. Sahifa har 30 soniyada o'zgarishni tekshirib yangilaydi.",
+      "title": "FOOT NEWS AI ishga tushdi",
+      "summary": "Yangiliklar avtomatik yangilanadi.",
+      "body": "To'liq maqola matni shu yerda ko'rinadi.",
       "quote": "Futbol har doim yangi sahifalar ochadi.",
       "source": "FOOT NEWS AI",
       "time": "Hozir",
