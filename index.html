@@ -1,20 +1,46 @@
-<button class="nav-btn" data-tab="ai" type="button">
-        <svg viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="2">
-          <rect x="6" y="7" width="12" height="11" rx="4" />
-          <path d="M12 3v4M9 12h.01M15 12h.01M9.5 15.5c1 .8 4 .8 5 0" stroke-linecap="round" />
-        </svg>
-        <span>AI</span>
-      </button>
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>FOOT NEWS AI</title>
+  <link rel="stylesheet" href="./style.css?v=5" />
+</head>
+<body>
+  <div id="splash-screen" class="splash">
+    <div class="splash-inner">
+      <div class="splash-ball">⚽</div>
+      <div class="brand-logo">FOOT <span>NEWS</span> <em>AI</em></div>
+      <p class="splash-sub">Futbol yangiliklari. Sun'iy intellekt bilan.</p>
+      <div class="loader-track"><div class="loader-bar"></div></div>
+    </div>
+  </div>
 
-      <button class="nav-btn" data-tab="menu" type="button">
-        <svg viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="2.2">
-          <path d="M4 7h16M4 12h16M4 17h16" stroke-linecap="round" />
-        </svg>
-        <span>Menyu</span>
-      </button>
+  <div class="app-wrap">
+    <header id="top-header" class="top-header">
+      <div id="header-left" class="header-left"></div>
+      <div id="header-right" class="header-right"></div>
+    </header>
+
+    <main id="app-main" class="app-main"></main>
+
+    <section id="article-modal" class="article-screen hidden">
+      <div class="sub-header">
+        <button id="btn-close-article" class="icon-btn" type="button">←</button>
+        <button id="btn-bookmark-article" class="icon-btn" type="button">★</button>
+      </div>
+      <div id="article-content" class="article-content"></div>
+    </section>
+
+    <nav class="bottom-nav">
+      <button class="nav-btn active" data-tab="home" type="button"><span>🏠</span><span>Asosiy</span></button>
+      <button class="nav-btn" data-tab="live" type="button"><span>🛡️</span><span>Jonli</span></button>
+      <button class="nav-btn" data-tab="search" type="button"><span>🔍</span><span>Qidiruv</span></button>
+      <button class="nav-btn" data-tab="ai" type="button"><span>🤖</span><span>AI</span></button>
+      <button class="nav-btn" data-tab="menu" type="button"><span>☰</span><span>Menyu</span></button>
     </nav>
   </div>
 
-  <script src="./app.js?v=3"></script>
+  <script src="./app.js?v=5"></script>
 </body>
 </html>
